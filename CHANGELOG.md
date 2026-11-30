@@ -2,6 +2,12 @@
 
 All notable changes to the DSH Api Client project will be documented in this file.
 
+## [0.11.2] - YYYY-MM-DD
+
+### Removed
+
+* Support for `prod-azure-dsh` platform.
+
 ## [0.11.1] - 2026-1-27
 
 ### Fixed

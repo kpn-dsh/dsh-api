@@ -56,15 +56,5 @@
     "realm": "prod-lz-dsh",
     "public-domain": "dsh-prod.dsh.prod.aws.kpn.com",
     "private-domain": "dsh-prod.dsh.prod.aws.kpn.org"
-  },
-  {
-    "name": "prod-azure-dsh",
-    "description": "Production platform for non KPN tenants",
-    "alias": "prodaz",
-    "is-production": true,
-    "cloud-provider": "azure",
-    "issuer-endpoint": "https://auth.prod.cp.kpn-dsh.com/auth/realms/prod-azure-dsh",
-    "realm": "prod-azure-dsh",
-    "public-domain": "az.kpn-dsh.com"
   }
 ]
